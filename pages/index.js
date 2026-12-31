@@ -7,7 +7,7 @@ function teste() {
 }
 
 function teste2() {
-     console.log('indentação errada')
+  console.log("indentação errada");
 }
 
 export default Home;
